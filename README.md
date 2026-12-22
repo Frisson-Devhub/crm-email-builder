@@ -20,7 +20,7 @@ see `LICENSE`), trimmed and adapted for PropCRM.
 
 ```sh
 npm ci
-npm run build --ws          # packages first, then the editor app
+npm run build               # packages first, then the editor app
 cd examples/vite-emailbuilder-mui
 npx vite                    # http://localhost:5174
 ```

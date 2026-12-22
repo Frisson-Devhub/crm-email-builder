@@ -14,7 +14,7 @@ Waypoint branding are removed. Added: the bridge, the Empty and Default starting
 ```sh
 # from the repository root, once
 npm ci
-npm run build --ws                        # builds packages/* that the editor imports (and this app)
+npm run build                             # builds packages/* that the editor imports, then this app
 
 # then
 cd examples/vite-emailbuilder-mui
@@ -28,7 +28,7 @@ In the CRM, set `VITE_EMAIL_EDITOR_URL=http://localhost:5174`.
 | Setting          | Value                                                                                      |
 | ---------------- | ------------------------------------------------------------------------------------------ |
 | Install          | `npm ci` (repository root)                                                                 |
-| Build            | `npm run build --ws` (repository root: packages first, then this app)                      |
+| Build            | `npm run build` (repository root: packages first, then this app; also in `vercel.json`)    |
 | Output           | `examples/vite-emailbuilder-mui/dist` (static files, one page, served from `/`)            |
 | Env (build time) | `VITE_ALLOWED_PARENT_ORIGINS=https://<crm domain>`: exact origins, comma separated, no `*` |
 
